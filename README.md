@@ -31,11 +31,14 @@ I build tools that sit at the intersection of **databases, quantitative finance,
 
 ---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/spec-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/spec-light.svg" />
-  <img src="./assets/spec-light.svg" alt="Operating spec and primary tooling" width="100%" />
-</picture>
+### Tech Stack
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,py,js,react,nextjs,electron,nodejs,tailwind,vite,threejs,postgres,sqlite,supabase,docker,linux,vercel,gcp,git&theme=dark&perline=9" />
+    <img src="https://skillicons.dev/icons?i=ts,py,js,react,nextjs,electron,nodejs,tailwind,vite,threejs,postgres,sqlite,supabase,docker,linux,vercel,gcp,git&theme=light&perline=9" alt="TypeScript, Python, JavaScript, React, Next.js, Electron, Node.js, Tailwind CSS, Vite, Three.js, PostgreSQL, SQLite, Supabase, Docker, Linux, Vercel, GCP, Git" />
+  </picture>
+</p>
 
 ### Field Notes
 
@@ -51,5 +54,5 @@ I build tools that sit at the intersection of **databases, quantitative finance,
   <a href="mailto:sajalmishra0906@gmail.com"><b>sajalmishra0906@gmail.com</b></a>
 </p>
 <p align="center">
-  <sub>Set with native dual-theme SVGs — no external stat widgets, counters, or tracking pixels.</sub>
+  <sub>Built with native dual-theme SVGs — no stat cards, counters, or tracking pixels.</sub>
 </p>
