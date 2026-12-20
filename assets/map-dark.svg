@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="318" viewBox="0 0 1200 318" role="img" aria-label="Systems architecture map">
+  <rect width="1200" height="318" rx="12" fill="#0B0D10"/>
+  <rect x="0.5" y="0.5" width="1199" height="317" rx="11.5" fill="none" stroke="#222936"/>
+
+  <!-- Header -->
+  <g font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.6" fill="#6B7280">
+    <text x="36" y="34">FIG. 01  —  DOMAIN ARCHITECTURE</text>
+    <text x="1164" y="34" text-anchor="end">PUBLIC REPOSITORIES ONLY</text>
+  </g>
+  <line x1="36" y1="46" x2="1164" y2="46" stroke="#1E2530"/>
+
+  <!-- Lane Labels -->
+  <g font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.4" font-weight="600">
+    <text x="36" y="76" fill="#10B981">LANE 01  /  PRODUCTS &amp; DATA</text>
+    <text x="424" y="76" fill="#38BDF8">LANE 02  /  QUANT &amp; SIGNAL</text>
+    <text x="812" y="76" fill="#F59E0B">LANE 03  /  AUTONOMOUS OPS</text>
+  </g>
+
+  <!-- Vertical dividers -->
+  <line x1="406" y1="62" x2="406" y2="278" stroke="#1E2530" stroke-dasharray="3 4"/>
+  <line x1="794" y1="62" x2="794" y2="278" stroke="#1E2530" stroke-dasharray="3 4"/>
+
+  <!-- Cross-lane signal bus -->
+  <path d="M 386 135 H 424 M 774 135 H 812" stroke="#222936" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <path d="M 386 232 H 424 M 774 232 H 812" stroke="#222936" stroke-width="1.2" stroke-dasharray="3 3"/>
+
+  <!-- Lane 01 Nodes -->
+  
+  <g>
+    <rect x="36" y="94" width="350" height="82" rx="7" fill="#121720" stroke="#222936" stroke-width="1"/>
+    <rect x="36" y="94" width="3.5" height="82" rx="1.5" fill="#10B981"/>
+    <rect x="50" y="106" width="78" height="17" rx="3" fill="#0D241E"/>
+    <text x="57" y="118" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1" fill="#10B981" font-weight="600">DESKTOP OS</text>
+    <text x="50" y="144" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F3F4F6" letter-spacing="-0.3">Nomadic</text>
+    <text x="50" y="163" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#9CA3AF">Roadmaps · Prep · Job matching</text>
+  </g>
+  
+  <g>
+    <rect x="36" y="192" width="350" height="82" rx="7" fill="#121720" stroke="#222936" stroke-width="1"/>
+    <rect x="36" y="192" width="3.5" height="82" rx="1.5" fill="#10B981"/>
+    <rect x="50" y="204" width="84" height="17" rx="3" fill="#0D241E"/>
+    <text x="57" y="216" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1" fill="#10B981" font-weight="600">POSTGRES 16</text>
+    <text x="50" y="242" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F3F4F6" letter-spacing="-0.3">Closebook</text>
+    <text x="50" y="261" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#9CA3AF">10 3NF tables · 23 FKs · ER + SQL</text>
+  </g>
+
+  <!-- Lane 02 Nodes -->
+  
+  <g>
+    <rect x="424" y="94" width="350" height="82" rx="7" fill="#121720" stroke="#222936" stroke-width="1"/>
+    <rect x="424" y="94" width="3.5" height="82" rx="1.5" fill="#38BDF8"/>
+    <rect x="438" y="106" width="72" height="17" rx="3" fill="#0C2230"/>
+    <text x="445" y="118" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1" fill="#38BDF8" font-weight="600">SVD + HMM</text>
+    <text x="438" y="144" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F3F4F6" letter-spacing="-0.3">RSEW</text>
+    <text x="438" y="163" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#9CA3AF">Market regime-shift early warning</text>
+  </g>
+  
+  <g>
+    <rect x="424" y="192" width="350" height="82" rx="7" fill="#121720" stroke="#222936" stroke-width="1"/>
+    <rect x="424" y="192" width="3.5" height="82" rx="1.5" fill="#38BDF8"/>
+    <rect x="438" y="204" width="78" height="17" rx="3" fill="#0C2230"/>
+    <text x="445" y="216" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1" fill="#38BDF8" font-weight="600">10K+ PATHS</text>
+    <text x="438" y="242" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F3F4F6" letter-spacing="-0.3">Monte Carlo Optimizer</text>
+    <text x="438" y="261" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#9CA3AF">Sharpe · Sortino · VaR · CVaR</text>
+  </g>
+
+  <!-- Lane 03 Nodes -->
+  
+  <g>
+    <rect x="812" y="94" width="352" height="82" rx="7" fill="#121720" stroke="#222936" stroke-width="1"/>
+    <rect x="812" y="94" width="3.5" height="82" rx="1.5" fill="#F59E0B"/>
+    <rect x="826" y="106" width="91" height="17" rx="3" fill="#261B0A"/>
+    <text x="833" y="118" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1" fill="#F59E0B" font-weight="600">STEALTH + AI</text>
+    <text x="826" y="144" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F3F4F6" letter-spacing="-0.3">instagram-outreach-crm</text>
+    <text x="826" y="163" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#9CA3AF">Multi-account · SQLite WAL · CRM</text>
+  </g>
+  
+  <g>
+    <rect x="812" y="192" width="352" height="82" rx="7" fill="#121720" stroke="#222936" stroke-width="1"/>
+    <rect x="812" y="192" width="3.5" height="82" rx="1.5" fill="#F59E0B"/>
+    <rect x="826" y="204" width="78" height="17" rx="3" fill="#261B0A"/>
+    <text x="833" y="216" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1" fill="#F59E0B" font-weight="600">BOTS + NLP</text>
+    <text x="826" y="242" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F3F4F6" letter-spacing="-0.3">flashjob · vibe-check</text>
+    <text x="826" y="261" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#9CA3AF">Automated alerts &amp; sentiment</text>
+  </g>
+
+  <!-- Bottom note -->
+  <text x="36" y="301" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.2" fill="#6B7280">ZERO THIRD-PARTY STAT WIDGETS  ·  NATIVE SVG  ·  LIGHT + DARK ADAPTIVE</text>
+  <text x="1164" y="301" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.2" fill="#6B7280" text-anchor="end">github.com/snipy09</text>
+</svg>

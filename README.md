@@ -1,73 +1,55 @@
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img src="./assets/header-light.svg" alt="Sajal Kumar Mishra — AI products, quant systems, and automation" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img src="./assets/hero-light.svg" alt="Sajal Kumar Mishra — Engineering Dossier (snipy09)" width="100%" />
 </picture>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0F172A?style=flat-square&logo=github&logoColor=white)](https://snipy09.github.io)
-[![Nomadic](https://img.shields.io/badge/NOMADIC-7C3AED?style=flat-square&logo=electron&logoColor=white)](https://nomadicai.vercel.app)
-[![Email](https://img.shields.io/badge/EMAIL-2563EB?style=flat-square&logo=gmail&logoColor=white)](mailto:sajalmishra0906@gmail.com)
+<br />
 
-</div>
+I build tools that sit at the intersection of **databases, quantitative finance, and browser automation** — mostly TypeScript and Python, shipped end-to-end without bloat.
 
-```text
-$ whoami
-Sajal Kumar Mishra
-
-$ current-focus
-AI products × quantitative finance × automation
-
-$ status
-Building Nomadic and turning ideas into software people can actually use.
-```
-
-## Featured systems
-
-| Project | The short version |
-|:---|:---|
-| [**Nomadic**](https://nomadicai.vercel.app) | Desktop career operating system with learning roadmaps, interview prep, job matching, application review, and progress tracking. |
-| [**RSEW**](https://github.com/snipy09/RSEW) | Market regime-shift early warning system using rolling SVD and hidden Markov models. |
-| [**Monte Carlo Optimizer**](https://github.com/snipy09/Monte-carlo-simulation-for-portfolio-optimization) | 10k+ simulation portfolio analysis with Markowitz, Sharpe, Sortino, VaR, and CVaR. |
-| [**Subreddit Vibe Check**](https://github.com/snipy09/subreddit-vibe-check) | Real-time Reddit community sentiment and NLP analytics. |
-| [**Ads Insights**](https://github.com/snipy09/Meta-google-ads-integrated-dashboard) | Meta + Google Ads intelligence with AI-generated performance insights. |
-
-## Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,electron,nodejs,tailwind,vite,threejs,supabase,postgres,sqlite,docker,gcp,vercel,git,linux&perline=9" alt="Python, TypeScript, JavaScript, React, Next.js, Electron, Node.js, Tailwind, Vite, Three.js, Supabase, Postgres, SQLite, Docker, GCP, Vercel, Git, Linux" />
-
-</div>
-
-`NumPy` `pandas` `SciPy` `scikit-learn` `Streamlit` `Plotly` `Playwright` `Claude` `OpenAI`
-
-## Signal
-
-<div align="center">
+---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=snipy09&show_icons=true&hide_border=true&theme=transparent&hide_title=true&icon_color=a78bfa&text_color=cbd5e1&title_color=f8fafc" />
-  <img src="https://github-readme-stats.vercel.app/api?username=snipy09&show_icons=true&hide_border=true&hide_title=true&icon_color=7c3aed" height="180" alt="GitHub statistics" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/map-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/map-light.svg" />
+  <img src="./assets/map-light.svg" alt="Domain architecture map covering Products & Data, Quant & Signal, and Autonomous Ops" width="100%" />
 </picture>
+
+### Selected Work
+
+| No. | System | Brief | Links |
+| :-: | :----- | :---- | :---- |
+| `01` | **[Closebook](https://github.com/snipy09/closebook)** | Full-stack B2B CRM & live PostgreSQL 16 DBMS showcase — 10 3NF tables, 23 FKs, interactive ER diagram, and a read-only SQL explorer. | [Repo](https://github.com/snipy09/closebook) · [Demo](https://mandate-info-med-hence.trycloudflare.com/) |
+| `02` | **[instagram-outreach-crm](https://github.com/snipy09/instagram-outreach-crm)** | Multi-account AI outreach engine with Bézier humanization, SQLite WAL quota ledger, challenge detection, and a Kanban CRM control center. | [Repo](https://github.com/snipy09/instagram-outreach-crm) |
+| `03` | **[Nomadic](https://github.com/snipy09/nomadic)** | Cross-platform desktop career operating system — learning roadmaps, interview prep, job matching, and progress tracking. | [Repo](https://github.com/snipy09/nomadic) · [Site](https://nomadicai.runs-on.dev) |
+| `04` | **[RSEW](https://github.com/snipy09/RSEW)** | Market regime-shift early warning system built with rolling SVD and Hidden Markov Models. | [Repo](https://github.com/snipy09/RSEW) · [Live](https://regime-early-warning.vercel.app) |
+| `05` | **[Monte Carlo Optimizer](https://github.com/snipy09/Monte-carlo-simulation-for-portfolio-optimization)** | 10k+ simulation portfolio optimization engine covering Markowitz, Sharpe, Sortino, VaR, and CVaR. | [Repo](https://github.com/snipy09/Monte-carlo-simulation-for-portfolio-optimization) |
+| `06` | **[Subreddit Vibe Check](https://github.com/snipy09/subreddit-vibe-check)** | Real-time Reddit community sentiment intelligence powered by client-side NLP and Next.js. | [Repo](https://github.com/snipy09/subreddit-vibe-check) |
+
+<sub>Also in the lab: [`flashjob-marketing-bot`](https://github.com/snipy09/flashjob-marketing-bot) · [`telegram-job-bot`](https://github.com/snipy09/telegram-job-bot) · [`nomadic-releases`](https://github.com/snipy09/nomadic-releases)</sub>
+
+---
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=snipy09&layout=compact&hide_border=true&theme=transparent&hide_title=true&text_color=cbd5e1&title_color=f8fafc" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=snipy09&layout=compact&hide_border=true&hide_title=true" height="180" alt="Top languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/spec-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/spec-light.svg" />
+  <img src="./assets/spec-light.svg" alt="Operating spec and primary tooling" width="100%" />
 </picture>
 
-</div>
+### Field Notes
 
-<div align="center">
+- **How I work:** schema and invariants first, UI second, third-party dependencies last.
+- **Currently building:** sharper automation pipelines, relational DBMS tooling, and desktop AI workflows.
+- **Open to:** internships, freelance builds, and technical collaborations worth shipping.
 
-[![GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=snipy09&hide_border=true&bg_color=ffffff00&color=7c3aed&line=7c3aed&point=a78bfa&area=true)](https://github.com/snipy09)
+---
 
-</div>
-
-<div align="center">
-
-**Open to internships, freelance builds, and collaborations.**
-
-<sub><a href="mailto:sajalmishra0906@gmail.com">Email</a> · <a href="https://snipy09.github.io">Portfolio</a> · <a href="https://github.com/snipy09">GitHub</a></sub>
-
-</div>
+<p align="center">
+  <a href="https://sajal-mishra.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://snipy09.github.io"><b>GitHub Site</b></a> &nbsp;·&nbsp;
+  <a href="mailto:sajalmishra0906@gmail.com"><b>sajalmishra0906@gmail.com</b></a>
+</p>
+<p align="center">
+  <sub>Set with native dual-theme SVGs — no external stat widgets, counters, or tracking pixels.</sub>
+</p>
